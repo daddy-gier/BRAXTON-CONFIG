@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.vite/
+out/
+*.log
+.env
+.env.local
+*.exe
+*.dll
+*.pak
+*.dat
+*.bin
+```javascript

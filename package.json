@@ -1,0 +1,52 @@
+{
+  "name": "braxton-config",
+  "version": "1.0.0",
+  "description": "BRAXTON-CONFIG — Personal Local AI Console",
+  "main": "./main.js",
+  "author": "daddy-gier",
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "start": "NODE_ENV=development electron .",
+    "make": "electron-forge make",
+    "package": "electron-forge package",
+    "setup": "npm install && cd server && npm install"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@electron-forge/cli": "^7.11.1",
+    "@electron-forge/maker-squirrel": "^7.11.1",
+    "@electron-forge/maker-zip": "^7.11.1",
+    "@vitejs/plugin-react": "^4.0.0",
+    "electron": "latest",
+    "electron-squirrel-startup": "^1.0.1",
+    "vite": "^4.3.9"
+  },
+  "config": {
+    "forge": {
+      "packagerConfig": {
+        "name": "BRAXTON",
+        "executableName": "braxton",
+        "asar": true
+      },
+      "makers": [
+        {
+          "name": "@electron-forge/maker-squirrel",
+          "config": {
+            "name": "braxton"
+          }
+        },
+        {
+          "name": "@electron-forge/maker-zip",
+          "platforms": [
+            "win32"
+          ]
+        }
+      ]
+    }
+  }
+}
