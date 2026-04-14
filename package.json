@@ -11,7 +11,8 @@
     "start": "NODE_ENV=development electron .",
     "make": "electron-forge make",
     "package": "electron-forge package",
-    "setup": "npm install && cd server && npm install"
+    "setup": "npm install && cd server && npm install",
+    "install:claudecode": "bash scripts/download-claudecode.sh"
   },
   "dependencies": {
     "react": "^18.2.0",
